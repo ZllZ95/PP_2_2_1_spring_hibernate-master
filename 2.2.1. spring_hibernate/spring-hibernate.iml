@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module version="4">
+  <component name="FacetManager">
+    <facet type="jpa" name="JPA">
+      <configuration>
+        <setting name="validation-enabled" value="true" />
+        <datasource-mapping>
+          <factory-entry name="spring-hibernate" value="01c706f0-d3a3-4eb8-9304-a61f02dd3d3e" />
+        </datasource-mapping>
+        <naming-strategy-map>
+          <unit-entry name="spring-hibernate" />
+        </naming-strategy-map>
+      </configuration>
+    </facet>
+  </component>
+</module>
