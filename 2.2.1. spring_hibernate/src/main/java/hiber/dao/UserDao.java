@@ -9,5 +9,5 @@ public interface UserDao {
    void add(User user);
    List<User> listUsers();
 
-   SessionFactory getSessionFactory();
+   User getUserByCarDetails(String model, int series);
 }
